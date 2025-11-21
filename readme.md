@@ -32,7 +32,6 @@ A simple **multi-client chat application** built using **Python**, featuring:
 
 * [Features](#-features)
 * [Project Structure](#-project-structure)
-* [Screenshots](#-screenshots)
 * [Requirements](#-requirements)
 * [Installation](#-installation)
 * [How to Run](#-how-to-run)
@@ -62,19 +61,6 @@ chat-application/
 ├── client.py           # Tkinter GUI client
 ├── requirements.txt    # Dependencies
 └── README.md           # Project documentation
-```
-
----
-
-## 🖼️ Screenshots
-
-> *(Add your screenshots here)*
-> Example:
-
-```
-screenshots/
-   client_ui.png
-   server_console.png
 ```
 
 ---
